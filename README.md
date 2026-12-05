@@ -10,12 +10,13 @@ I am also interested in open science, transparent data management and reproducib
 
 ## Currently 
 
-Doing my PhD on the FUNDER project (https://betweenthefjords.w.uib.no/funder/) on disentangling direct and indirect effects of climate on the plant-soil food web, in the Between the Fjords lab at the University of Bergen.
+Doing my PhD on the [FUNDER](https://betweenthefjords.w.uib.no/funder/) project on disentangling direct and indirect effects of climate on the plant-soil food web, in the [Between the Fjords](https://betweenthefjords.w.uib.no/home/) lab at the University of Bergen.
 
 ## Reach me by
 
 E-mail: peter.farsund@uib.no / pgfarsund@gmail.com
-ORCiD: 0000-0003-2088-4459
+
+ORCiD: [0000-0003-2088-4459](https://orcid.org/0000-0003-2088-4459)
 
 <!--
 **pgfarsund/pgfarsund** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
